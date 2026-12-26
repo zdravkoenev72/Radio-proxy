@@ -55,5 +55,6 @@ curl_setopt_array($ch, [
     }
 ]);
 curl_exec($ch);
+error_log('Radio proxy: HTTP=' . curl_getinfo($ch, CURLINFO_HTTP_CODE) . ' cURL=' . curl_errno($ch) . ' Error=' . curl_error($ch));
 curl_close($ch);
 if (!$started && !headers_sent()) { http_response_code(502); header('Content-Type: text/plain'); echo 'Radio stream unavailable'; }

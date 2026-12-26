@@ -35,7 +35,7 @@ curl_setopt_array($ch, [
     CURLOPT_CONNECTTIMEOUT => 10,
     CURLOPT_TIMEOUT => 0,
     CURLOPT_LOW_SPEED_LIMIT => 1,
-    CURLOPT_LOW_SPEED_TIME => 30,
+    CURLOPT_LOW_SPEED_TIME => 120,
     CURLOPT_HTTPHEADER => ['Icy-MetaData: 0', 'Accept: */*'],
     CURLOPT_USERAGENT => 'UltraPristisRadio/6.002',
     CURLOPT_HEADERFUNCTION => function($ch, $line) use (&$status, &$type) {

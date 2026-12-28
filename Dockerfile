@@ -6,5 +6,6 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 COPY radio-proxy.php /var/www/html/
+COPY radio-proxy-test.php /var/www/html/
 
 EXPOSE 80
